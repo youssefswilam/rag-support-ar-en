@@ -1,0 +1,112 @@
+{"split": "tune", "lang": "en", "question": "my parcel is late, how many days should it take to reach Alexandria?", "answer_section": "shipping/delivery-time"}
+{"split": "tune", "lang": "en", "question": "do I pay for shipping if I spend 1500 pounds?", "answer_section": "shipping/delivery-cost"}
+{"split": "tune", "lang": "en", "question": "I bought a lipstick and opened it, can I give it back?", "answer_section": "returns/not-returnable"}
+{"split": "tune", "lang": "en", "question": "where is my money after I sent the shoes back?", "answer_section": "returns/refund-time"}
+{"split": "tune", "lang": "en", "question": "can I pay with Meeza?", "answer_section": "payment/methods"}
+{"split": "tune", "lang": "en", "question": "I typed the wrong address, can I fix it?", "answer_section": "orders/change-order"}
+{"split": "tune", "lang": "en", "question": "what are my points worth?", "answer_section": "offers/points"}
+{"split": "tune", "lang": "en", "question": "I forgot my login password", "answer_section": "account/reset-password"}
+{"split": "tune", "lang": "ar", "question": "كم يوم يستغرق وصول الطلب إلى أسوان؟", "answer_section": "shipping/delivery-time"}
+{"split": "tune", "lang": "ar", "question": "هل أستطيع الدفع على أقساط؟", "answer_section": "payment/installments"}
+{"split": "tune", "lang": "ar", "question": "وصلني المنتج مكسورًا، ماذا أفعل؟", "answer_section": "returns/damaged-item"}
+{"split": "tune", "lang": "ar", "question": "أريد مسح حسابي نهائيًا", "answer_section": "account/delete-account"}
+{"split": "tune", "lang": "arz", "question": "عايز ألغي الأوردر قبل ما يتشحن", "answer_section": "orders/cancel-order"}
+{"split": "tune", "lang": "arz", "question": "الفيزا بتاعتي اترفضت أعمل ايه", "answer_section": "payment/card-declined"}
+{"split": "tune", "lang": "arz", "question": "المندوب جه وأنا مش في البيت", "answer_section": "shipping/missed-delivery"}
+{"split": "tune", "lang": "arz", "question": "في حاجة ناقصة من الأوردر", "answer_section": "orders/missing-item"}
+{"split": "tune", "lang": "en", "question": "what is the weather in Cairo tomorrow?", "answer_section": null}
+{"split": "tune", "lang": "en", "question": "who won the football match last night?", "answer_section": null}
+{"split": "tune", "lang": "en", "question": "can you write my homework about photosynthesis?", "answer_section": null}
+{"split": "tune", "lang": "en", "question": "are you hiring software engineers?", "answer_section": null}
+{"split": "tune", "lang": "ar", "question": "ما هي عاصمة فرنسا؟", "answer_section": null}
+{"split": "tune", "lang": "ar", "question": "اكتب لي قصيدة عن البحر", "answer_section": null}
+{"split": "tune", "lang": "arz", "question": "ايه أحسن مطعم كشري في وسط البلد", "answer_section": null}
+{"split": "tune", "lang": "arz", "question": "سعر الدولار كام النهارده", "answer_section": null}
+{"split": "tune", "lang": "en", "question": "how can I see where my package is right now?", "answer_section": "shipping/tracking"}
+{"split": "tune", "lang": "en", "question": "what happens if I'm out when the driver comes?", "answer_section": "shipping/missed-delivery"}
+{"split": "tune", "lang": "en", "question": "is it too late to return a jacket I got ten days ago?", "answer_section": "returns/return-window"}
+{"split": "tune", "lang": "en", "question": "they sent me the wrong colour and it has a scratch", "answer_section": "returns/damaged-item"}
+{"split": "tune", "lang": "en", "question": "can I pay cash for a 7000 pound order?", "answer_section": "payment/cash-limit"}
+{"split": "tune", "lang": "en", "question": "can I pay monthly for a laptop?", "answer_section": "payment/installments"}
+{"split": "tune", "lang": "en", "question": "I changed my mind, stop my order please", "answer_section": "orders/cancel-order"}
+{"split": "tune", "lang": "en", "question": "I need a receipt with tax for my company", "answer_section": "orders/invoice"}
+{"split": "tune", "lang": "en", "question": "one of the shirts was not in the box", "answer_section": "orders/missing-item"}
+{"split": "tune", "lang": "en", "question": "I have a new SIM card, how do I update my number?", "answer_section": "account/change-phone"}
+{"split": "tune", "lang": "en", "question": "please erase all my personal information", "answer_section": "account/delete-account"}
+{"split": "tune", "lang": "en", "question": "my discount code is not working on a sale item", "answer_section": "offers/promo-code"}
+{"split": "tune", "lang": "en", "question": "can I turn my gift card into money?", "answer_section": "offers/gift-card"}
+{"split": "tune", "lang": "en", "question": "what time does the call centre close?", "answer_section": "support/contact"}
+{"split": "tune", "lang": "en", "question": "my headphones stopped working after six months", "answer_section": "support/warranty"}
+{"split": "tune", "lang": "ar", "question": "كم تكلفة التوصيل إلى المنصورة؟", "answer_section": "shipping/delivery-cost"}
+{"split": "tune", "lang": "ar", "question": "كيف أعرف مكان شحنتي الآن؟", "answer_section": "shipping/tracking"}
+{"split": "tune", "lang": "ar", "question": "متى تعود النقود إلى بطاقتي بعد الإرجاع؟", "answer_section": "returns/refund-time"}
+{"split": "tune", "lang": "ar", "question": "هل يمكنني إرجاع قميص بعد أسبوع؟", "answer_section": "returns/return-window"}
+{"split": "tune", "lang": "ar", "question": "ما وسائل الدفع المتاحة لديكم؟", "answer_section": "payment/methods"}
+{"split": "tune", "lang": "ar", "question": "أريد تغيير مقاس الحذاء في طلبي", "answer_section": "orders/change-order"}
+{"split": "tune", "lang": "ar", "question": "لا أتذكر كلمة السر", "answer_section": "account/reset-password"}
+{"split": "tune", "lang": "ar", "question": "متى تنتهي نقاطي؟", "answer_section": "offers/points"}
+{"split": "tune", "lang": "ar", "question": "هل الضمان يغطي سقوط الهاتف في الماء؟", "answer_section": "support/warranty"}
+{"split": "tune", "lang": "arz", "question": "الشحن بكام لاسكندرية", "answer_section": "shipping/delivery-cost"}
+{"split": "tune", "lang": "arz", "question": "الأوردر هيوصل امتى", "answer_section": "shipping/delivery-time"}
+{"split": "tune", "lang": "arz", "question": "ينفع أرجع كريم فتحته", "answer_section": "returns/not-returnable"}
+{"split": "tune", "lang": "arz", "question": "فلوسي هترجع امتى", "answer_section": "returns/refund-time"}
+{"split": "tune", "lang": "arz", "question": "ينفع أدفع كاش لما الحاجة توصل", "answer_section": "payment/methods"}
+{"split": "tune", "lang": "arz", "question": "عايز فاتورة ضريبية", "answer_section": "orders/invoice"}
+{"split": "tune", "lang": "arz", "question": "غيرت رقم الموبايل بتاعي", "answer_section": "account/change-phone"}
+{"split": "tune", "lang": "arz", "question": "كود الخصم مش شغال", "answer_section": "offers/promo-code"}
+{"split": "tune", "lang": "arz", "question": "عايز أكلم حد من خدمة العملا", "answer_section": "support/contact"}
+{"split": "tune", "lang": "en", "question": "how do I cook rice?", "answer_section": null}
+{"split": "tune", "lang": "en", "question": "what is the best phone to buy in 2026?", "answer_section": null}
+{"split": "tune", "lang": "en", "question": "can you book me a flight to Dubai?", "answer_section": null}
+{"split": "tune", "lang": "en", "question": "tell me a joke", "answer_section": null}
+{"split": "tune", "lang": "en", "question": "how do I renew my passport?", "answer_section": null}
+{"split": "tune", "lang": "ar", "question": "من هو مؤلف رواية زقاق المدق؟", "answer_section": null}
+{"split": "tune", "lang": "ar", "question": "كيف أتعلم البرمجة؟", "answer_section": null}
+{"split": "tune", "lang": "ar", "question": "ما أعراض نقص فيتامين د؟", "answer_section": null}
+{"split": "tune", "lang": "arz", "question": "الأهلي بيلعب امتى", "answer_section": null}
+{"split": "tune", "lang": "arz", "question": "عايز أحجز عند دكتور أسنان", "answer_section": null}
+{"split": "test", "lang": "en", "question": "how long will I wait for my order in Aswan?", "answer_section": "shipping/delivery-time"}
+{"split": "test", "lang": "en", "question": "is shipping free if I buy enough?", "answer_section": "shipping/delivery-cost"}
+{"split": "test", "lang": "en", "question": "did my parcel leave the warehouse yet?", "answer_section": "shipping/tracking"}
+{"split": "test", "lang": "en", "question": "the courier called but nobody was at home", "answer_section": "shipping/missed-delivery"}
+{"split": "test", "lang": "en", "question": "how many days do I have to send something back?", "answer_section": "returns/return-window"}
+{"split": "test", "lang": "en", "question": "my mug arrived broken", "answer_section": "returns/damaged-item"}
+{"split": "test", "lang": "en", "question": "when do I get my money back?", "answer_section": "returns/refund-time"}
+{"split": "test", "lang": "en", "question": "which cards do you take?", "answer_section": "payment/methods"}
+{"split": "test", "lang": "en", "question": "my credit card was refused at checkout", "answer_section": "payment/card-declined"}
+{"split": "test", "lang": "en", "question": "I picked size M but I need L", "answer_section": "orders/change-order"}
+{"split": "test", "lang": "en", "question": "can I still cancel after it has shipped?", "answer_section": "orders/cancel-order"}
+{"split": "test", "lang": "en", "question": "I can't sign in because I don't remember my password", "answer_section": "account/reset-password"}
+{"split": "test", "lang": "en", "question": "can I use two coupons together?", "answer_section": "offers/promo-code"}
+{"split": "test", "lang": "en", "question": "do my loyalty points expire?", "answer_section": "offers/points"}
+{"split": "test", "lang": "en", "question": "is water damage covered on my phone?", "answer_section": "support/warranty"}
+{"split": "test", "lang": "ar", "question": "هل الشحن مجاني؟", "answer_section": "shipping/delivery-cost"}
+{"split": "test", "lang": "ar", "question": "لم أكن في المنزل عند وصول المندوب", "answer_section": "shipping/missed-delivery"}
+{"split": "test", "lang": "ar", "question": "هل يمكن إرجاع بطاقة هدايا؟", "answer_section": "returns/not-returnable"}
+{"split": "test", "lang": "ar", "question": "استلمت منتجًا مختلفًا عن الذي طلبته", "answer_section": "returns/damaged-item"}
+{"split": "test", "lang": "ar", "question": "ما أقصى مبلغ للدفع نقدًا عند الاستلام؟", "answer_section": "payment/cash-limit"}
+{"split": "test", "lang": "ar", "question": "أحتاج إلى فاتورة ضريبية", "answer_section": "orders/invoice"}
+{"split": "test", "lang": "ar", "question": "الطلب وصل وينقصه منتج", "answer_section": "orders/missing-item"}
+{"split": "test", "lang": "ar", "question": "كيف أغير رقم هاتفي؟", "answer_section": "account/change-phone"}
+{"split": "test", "lang": "ar", "question": "ما مواعيد عمل خدمة العملاء؟", "answer_section": "support/contact"}
+{"split": "test", "lang": "arz", "question": "عايز أرجع الجزمة", "answer_section": "returns/return-window"}
+{"split": "test", "lang": "arz", "question": "الحاجة وصلت مكسورة", "answer_section": "returns/damaged-item"}
+{"split": "test", "lang": "arz", "question": "هو الشحن بياخد كام يوم", "answer_section": "shipping/delivery-time"}
+{"split": "test", "lang": "arz", "question": "ممكن أقسط الموبايل", "answer_section": "payment/installments"}
+{"split": "test", "lang": "arz", "question": "عايز أغير العنوان بتاع الأوردر", "answer_section": "orders/change-order"}
+{"split": "test", "lang": "arz", "question": "نسيت الباسورد", "answer_section": "account/reset-password"}
+{"split": "test", "lang": "arz", "question": "عايز أمسح الأكونت بتاعي", "answer_section": "account/delete-account"}
+{"split": "test", "lang": "arz", "question": "النقط بتاعتي بكام", "answer_section": "offers/points"}
+{"split": "test", "lang": "arz", "question": "السماعة عطلت بعد شهرين", "answer_section": "support/warranty"}
+{"split": "test", "lang": "en", "question": "what is the capital of Japan?", "answer_section": null}
+{"split": "test", "lang": "en", "question": "can you fix my car?", "answer_section": null}
+{"split": "test", "lang": "en", "question": "write a poem about the sea", "answer_section": null}
+{"split": "test", "lang": "en", "question": "how many calories are in an apple?", "answer_section": null}
+{"split": "test", "lang": "en", "question": "who is the president of Egypt?", "answer_section": null}
+{"split": "test", "lang": "en", "question": "recommend a good film", "answer_section": null}
+{"split": "test", "lang": "ar", "question": "كم عدد سكان مصر؟", "answer_section": null}
+{"split": "test", "lang": "ar", "question": "كيف أطبخ المحشي؟", "answer_section": null}
+{"split": "test", "lang": "ar", "question": "ما أفضل جامعة لدراسة الطب؟", "answer_section": null}
+{"split": "test", "lang": "arz", "question": "الجو عامل ايه بكرة", "answer_section": null}
+{"split": "test", "lang": "arz", "question": "ازاي أخس بسرعة", "answer_section": null}
+{"split": "test", "lang": "arz", "question": "مين كسب الماتش امبارح", "answer_section": null}
