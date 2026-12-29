@@ -9,7 +9,7 @@ from dataclasses import dataclass
 from rag.index import Hit, Index
 
 # Chosen on the "tune" questions only. See eval/run.py.
-MIN_SIMILARITY = 0.45
+MIN_SIMILARITY = 0.42
 
 REFUSAL = {
     "en": "I can't find this in the help documents. Please contact support.",
